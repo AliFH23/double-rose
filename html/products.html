@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/css/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/Home.html">FF Rose</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav mx-auto">
+          <a class="nav-link" href="/Home.html">Home</a>
+          <a class="nav-link active" href="/products.html">Products</a>
+          <a class="nav-link" href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+          <a class="nav-link" href="/about.html">About</a>
+          <a class="nav-link" href="/contact.html">Contact</a>
+        </div>
+
+        <a class="btn btn-primary login-btn" href="/login.html">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="products-header text-center">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Choose flowers for every special occasion</p>
+    </div>
+  </section>
+
+  <section class="categories-links py-4 text-center">
+    <div class="container">
+      <a href="#romantic"   class="btn btn-outline-secondary m-2">Romantic Red Roses</a>
+      <a href="#wedding"    class="btn btn-outline-secondary m-2">Wedding Flowers</a>
+      <a href="#graduation" class="btn btn-outline-secondary m-2">Graduation Flowers</a>
+      <a href="#hospital"   class="btn btn-outline-secondary m-2">Hospital Flowers</a>
+    </div>
+  </section>
+
+  <!-- ===== Romantic ===== -->
+  <section id="romantic" class="container py-5">
+    <h2 class="text-center mb-4">Romantic Red Roses</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Classic Red Roses" data-price="40" data-image="/image/Classic Red Roses.png">
+          <img src="/image/Classic Red Roses.png" class="card-img-top" alt="Classic Red Roses">
+          <div class="card-body text-center">
+            <h5>Classic Red Roses</h5>
+            <p>40 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Engagement Flower" data-price="100" data-image="/image/eng.png">
+          <img src="/image/eng.png" class="card-img-top" alt="Engagement Flower">
+          <div class="card-body text-center">
+            <h5>Engagement Flower</h5>
+            <p>100 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Rose Bouquet" data-price="25" data-image="/images/rose.png">
+          <img src="/images/rose.png" class="card-img-top" alt="Rose Bouquet">
+          <div class="card-body text-center">
+            <h5>Rose Bouquet</h5>
+            <p>25 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Flower box with chocolate" data-price="30" data-image="/image/flowers with choc.png">
+          <img src="/image/flowers with choc.png" class="card-img-top" alt="Flower box with chocolate">
+          <div class="card-body text-center">
+            <h5>Flower box with chocolate</h5>
+            <p>30 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="White rose with basket" data-price="50" data-image="/image/whiterose.png">
+          <img src="/image/whiterose.png" class="card-img-top" alt="White rose with basket">
+          <div class="card-body text-center">
+            <h5>White rose with basket</h5>
+            <p>50 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Rose of Soso" data-price="10" data-image="/image/small rose.png">
+          <img src="/image/small rose.png" class="card-img-top" alt="Rose of Soso">
+          <div class="card-body text-center">
+            <h5>Rose of Soso</h5>
+            <p>10 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Wedding ===== -->
+  <section id="wedding" class="container py-5">
+    <h2 class="text-center mb-4">Wedding Flowers</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Tulip" data-price="50" data-image="/image/wedding1.png">
+          <img src="/image/wedding1.png" class="card-img-top" alt="Tulip">
+          <div class="card-body text-center">
+            <h5>Tulip</h5>
+            <p>50 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Jouri with gypsophila" data-price="60" data-image="/image/wedding2.png">
+          <img src="/image/wedding2.png" class="card-img-top" alt="Jouri with gypsophila">
+          <div class="card-body text-center">
+            <h5>Jouri with gypsophila</h5>
+            <p>60 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Lilac rose with Lulu" data-price="40" data-image="/image/wedding3.png">
+          <img src="/image/wedding3.png" class="card-img-top" alt="Lilac rose with Lulu">
+          <div class="card-body text-center">
+            <h5>Lilac rose with Lulu</h5>
+            <p>40 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Gypsophila only" data-price="45" data-image="/image/wedding4.png">
+          <img src="/image/wedding4.png" class="card-img-top" alt="Gypsophila only">
+          <div class="card-body text-center">
+            <h5>Gypsophila only</h5>
+            <p>45 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Orchid" data-price="65" data-image="/image/wedding5.png">
+          <img src="/image/wedding5.png" class="card-img-top" alt="Orchid">
+          <div class="card-body text-center">
+            <h5>Orchid</h5>
+            <p>65 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Alaqahwan" data-price="40" data-image="/image/wedding6.png">
+          <img src="/image/wedding6.png" class="card-img-top" alt="Alaqahwan">
+          <div class="card-body text-center">
+            <h5>Alaqahwan</h5>
+            <p>40 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Graduation ===== -->
+  <section id="graduation" class="container py-5">
+    <h2 class="text-center mb-4">Graduation Flowers</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Girl Bouquet for Graduation" data-price="30" data-image="/image/Graduation1.png">
+          <img src="/image/Graduation1.png" class="card-img-top" alt="Girl Bouquet for Graduation">
+          <div class="card-body text-center">
+            <h5>Girl Bouquet for Graduation</h5>
+            <p>30 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Boy Bouquet for Graduation" data-price="35" data-image="/image/Graduation2.png">
+          <img src="/image/Graduation2.png" class="card-img-top" alt="Boy Bouquet for Graduation">
+          <div class="card-body text-center">
+            <h5>Boy Bouquet for Graduation</h5>
+            <p>35 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Box of roses with graduation cap" data-price="40" data-image="/image/Graduation3.png">
+          <img src="/image/Graduation3.png" class="card-img-top" alt="Box of roses with graduation cap">
+          <div class="card-body text-center">
+            <h5>Box of roses with graduation cap</h5>
+            <p>40 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Hospital ===== -->
+  <section id="hospital" class="container py-5">
+    <h2 class="text-center mb-4">Hospital Flowers</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Baby Boy" data-price="30" data-image="/image/Hos1.png">
+          <img src="/image/Hos1.png" class="card-img-top" alt="Baby Boy">
+          <div class="card-body text-center">
+            <h5>Baby Boy</h5>
+            <p>30 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Twins Boy & Girl" data-price="60" data-image="/image/Hos2.png">
+          <img src="/image/Hos2.png" class="card-img-top" alt="Twins Boy & Girl">
+          <div class="card-body text-center">
+            <h5>Twins Boy & Girl</h5>
+            <p>60 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100" data-name="Baby Girl" data-price="35" data-image="/image/Hos3.png">
+          <img src="/image/Hos3.png" class="card-img-top" alt="Baby Girl">
+          <div class="card-body text-center">
+            <h5>Baby Girl</h5>
+            <p>35 JD</p>
+            <button class="btn btn-outline-secondary add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white text-center p-3">
+    <p>© 2026 FF Rose - All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>
