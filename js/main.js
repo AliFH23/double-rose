@@ -1,13 +1,3 @@
-// ============================================
-//  FF Rose - main.js
-//  ملف واحد يشتغل على كل الصفحات
-// ============================================
-
-
-// ============================================
-//  1. CART MANAGER
-// ============================================
-
 const Cart = {
 
   getItems() {
@@ -65,9 +55,7 @@ const Cart = {
 };
 
 
-// ============================================
-//  2. AUTH MANAGER
-// ============================================
+
 
 const Auth = {
 
@@ -89,7 +77,7 @@ const Auth = {
 
   logout() {
     localStorage.removeItem('ffrose_current_user');
-    window.location.href = '/Home.html';
+    window.location.href = '/html/Home.html';
   },
 
   register(firstName, lastName, email, phone, password) {
@@ -118,9 +106,7 @@ const Auth = {
 };
 
 
-// ============================================
-//  3. TOAST
-// ============================================
+
 
 function showToast(msg, type = 'dark') {
   document.getElementById('ffrose-toast')?.remove();
@@ -158,9 +144,7 @@ function showToast(msg, type = 'dark') {
 }
 
 
-// ============================================
-//  4. NAVBAR
-// ============================================
+
 
 function initNavbar() {
   Cart.updateNavCount();
@@ -180,10 +164,7 @@ function initNavbar() {
 }
 
 
-// ============================================
-//  5. HOME & PRODUCTS - Add to Cart
-//  يقرأ data-name / data-price / data-image
-// ============================================
+
 
 function initProductCards() {
   document.querySelectorAll('.product-card').forEach(card => {
@@ -191,7 +172,7 @@ function initProductCards() {
     if (!btn) return;
 
     btn.addEventListener('click', () => {
-      // يقرأ من data attributes أولاً (الطريقة الصح)
+      
       const name  = card.dataset.name  || card.querySelector('h5, .card-title')?.textContent.trim();
       const price = parseFloat(card.dataset.price) || parseFloat(card.querySelector('p, .card-text')?.textContent.replace(/[^\d.]/g, ''));
       const image = card.dataset.image || card.querySelector('img')?.src || '';
@@ -205,9 +186,7 @@ function initProductCards() {
 }
 
 
-// ============================================
-//  6. CART PAGE
-// ============================================
+
 
 function initCartPage() {
   const DELIVERY = 5;
@@ -222,7 +201,7 @@ function initCartPage() {
         <div class="text-center py-5">
           <div style="font-size:60px">🌸</div>
           <h4 class="text-muted mt-3">Your cart is empty</h4>
-          <a href="/products.html" class="btn btn-outline-secondary mt-3">Browse Products</a>
+          <a href="/html/products.html" class="btn btn-outline-secondary mt-3">Browse Products</a>
         </div>
       `;
     } else {
@@ -251,7 +230,7 @@ function initCartPage() {
       `).join('');
     }
 
-    // Summary
+    
     const subtotal = Cart.getTotalPrice();
     const hasItems = items.length > 0;
     const delivery = hasItems ? DELIVERY : 0;
@@ -265,7 +244,7 @@ function initCartPage() {
 
     Cart.updateNavCount();
 
-    // أحداث الأزرار
+    
     container.querySelectorAll('.btn-minus').forEach(btn =>
       btn.addEventListener('click', () => { Cart.changeQty(btn.dataset.id, -1); render(); })
     );
@@ -279,7 +258,7 @@ function initCartPage() {
 
   render();
 
-  // Checkout
+  
   document.querySelector('.btn-primary')?.addEventListener('click', () => {
     if (Cart.getItems().length === 0) {
       showToast('Your cart is empty!', 'error');
@@ -291,15 +270,13 @@ function initCartPage() {
 }
 
 
-// ============================================
-//  7. LOGIN PAGE
-// ============================================
+
 
 function initLoginPage() {
   const form = document.querySelector('form');
   if (!form) return;
 
-  // Remember Me
+  
   const remembered = localStorage.getItem('ffrose_remember');
   if (remembered) {
     const emailInput = form.querySelector('input[type="email"]');
@@ -324,7 +301,7 @@ function initLoginPage() {
 
     if (result.success) {
       showToast(`Welcome back, ${result.user.firstName}! 🌸`, 'success');
-      setTimeout(() => { window.location.href = '/Home.html'; }, 1200);
+      setTimeout(() => { window.location.href = '/html/Home.html'; }, 1200);
     } else {
       showToast(result.msg, 'error');
     }
@@ -332,9 +309,7 @@ function initLoginPage() {
 }
 
 
-// ============================================
-//  8. REGISTER PAGE
-// ============================================
+
 
 function initRegisterPage() {
   const form = document.querySelector('form');
@@ -368,7 +343,7 @@ function initRegisterPage() {
 
     if (result.success) {
       showToast('Account created! Redirecting to login... 🌸', 'success');
-      setTimeout(() => { window.location.href = '/login.html'; }, 1500);
+      setTimeout(() => { window.location.href = '/html/login.html'; }, 1500);
     } else {
       showToast(result.msg, 'error');
     }
@@ -376,9 +351,7 @@ function initRegisterPage() {
 }
 
 
-// ============================================
-//  9. CONTACT PAGE
-// ============================================
+
 
 function initContactPage() {
   const form = document.querySelector('form');
@@ -409,9 +382,7 @@ function initContactPage() {
 }
 
 
-// ============================================
-//  ROUTER
-// ============================================
+
 
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -419,7 +390,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const path = location.pathname.toLowerCase();
 
-  // Home & Products - نفس الدالة تشتغل على الاثنين
   if (path.includes('home') || path === '/' || path.endsWith('index.html') || path.includes('product')) {
     initProductCards();
   }
